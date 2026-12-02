@@ -1,6 +1,6 @@
 [
   {
-    "count": 9284,
+    "count": 9671,
     "charName": "Amashiel",
     "playerName": "Amashiel"
   },
@@ -15,27 +15,32 @@
     "playerName": "Davis421"
   },
   {
-    "count": 3432,
+    "count": 3434,
     "charName": "žoldák",
     "playerName": "pitomec"
   },
   {
-    "count": 2335,
-    "charName": "Nyrelle",
-    "playerName": "tp_master"
-  },
-  {
-    "count": 2325,
+    "count": 2497,
     "charName": "Thesmar",
     "playerName": "Tharok"
   },
   {
-    "count": 2231,
+    "count": 2347,
+    "charName": "Nyrelle",
+    "playerName": "tp_master"
+  },
+  {
+    "count": 2274,
     "charName": "Lorenc Matlal",
     "playerName": "matysek06"
   },
   {
-    "count": 2166,
+    "count": 2254,
+    "charName": "Kaelun",
+    "playerName": "tp_master"
+  },
+  {
+    "count": 2176,
     "charName": "Velisar",
     "playerName": "Tharok"
   },
@@ -45,12 +50,7 @@
     "playerName": "Lord Dragoo"
   },
   {
-    "count": 1905,
-    "charName": "Kaelun",
-    "playerName": "tp_master"
-  },
-  {
-    "count": 1801,
+    "count": 1802,
     "charName": "Elowen Nightingale",
     "playerName": "Lord Dragoo"
   },
@@ -58,6 +58,16 @@
     "count": 1788,
     "charName": "Demi de Kordan",
     "playerName": "Ertai"
+  },
+  {
+    "count": 1759,
+    "charName": "Torborg",
+    "playerName": "Sup__92"
+  },
+  {
+    "count": 1755,
+    "charName": "Nyvara Lethariel",
+    "playerName": "Lord Dragoo"
   },
   {
     "count": 1639,
@@ -75,12 +85,12 @@
     "playerName": "Allastorr"
   },
   {
-    "count": 1495,
+    "count": 1510,
     "charName": "Ethan Hunt",
     "playerName": "FN2187"
   },
   {
-    "count": 1476,
+    "count": 1484,
     "charName": "Adrea Black",
     "playerName": "Lord Dragoo"
   },
@@ -88,15 +98,5 @@
     "count": 1458,
     "charName": "Kleopatra Filopator",
     "playerName": "matysek06"
-  },
-  {
-    "count": 1427,
-    "charName": "Nhyss",
-    "playerName": "Ertai"
-  },
-  {
-    "count": 1392,
-    "charName": "Nico Arna",
-    "playerName": "miniork2"
   }
 ]

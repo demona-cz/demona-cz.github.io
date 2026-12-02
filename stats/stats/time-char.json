@@ -1,21 +1,21 @@
 [
   {
-    "seconds": 5428977,
+    "seconds": 5672575,
     "charName": "Amashiel",
     "playerName": "Amashiel"
   },
   {
-    "seconds": 5037823,
+    "seconds": 5071460,
     "charName": "žoldák",
     "playerName": "pitomec"
   },
   {
-    "seconds": 4441180,
+    "seconds": 4558764,
     "charName": "Lady Linsy",
     "playerName": "Gortek_Gurmmison_JR"
   },
   {
-    "seconds": 2548172,
+    "seconds": 2671139,
     "charName": "Nyrelle",
     "playerName": "tp_master"
   },
@@ -25,27 +25,32 @@
     "playerName": "Lomikar"
   },
   {
-    "seconds": 1757702,
+    "seconds": 1927139,
     "charName": "Lorenc Matlal",
     "playerName": "matysek06"
   },
   {
-    "seconds": 1707667,
+    "seconds": 1715735,
     "charName": "Rehana Rena",
     "playerName": "darmodej"
   },
   {
-    "seconds": 1588174,
+    "seconds": 1590448,
     "charName": "Donatra de Kordan",
     "playerName": "Lord Dragoo"
   },
   {
-    "seconds": 1513257,
+    "seconds": 1551196,
+    "charName": "Thesmar",
+    "playerName": "Tharok"
+  },
+  {
+    "seconds": 1521354,
     "charName": "Velisar",
     "playerName": "Tharok"
   },
   {
-    "seconds": 1484408,
+    "seconds": 1488968,
     "charName": "Elowen Nightingale",
     "playerName": "Lord Dragoo"
   },
@@ -55,19 +60,24 @@
     "playerName": "Sin"
   },
   {
-    "seconds": 1451915,
+    "seconds": 1452482,
     "charName": "Darthcecka",
     "playerName": "Beribet"
   },
   {
-    "seconds": 1447259,
-    "charName": "Thesmar",
-    "playerName": "Tharok"
+    "seconds": 1440210,
+    "charName": "Vykkuk",
+    "playerName": "darmodej"
   },
   {
-    "seconds": 1426607,
+    "seconds": 1432060,
     "charName": "You Amerdans",
     "playerName": "Aldebaran Antares"
+  },
+  {
+    "seconds": 1267863,
+    "charName": "Kladivbuš Kujperlík",
+    "playerName": "pitomec"
   },
   {
     "seconds": 1234513,
@@ -75,27 +85,17 @@
     "playerName": "Allastorr"
   },
   {
-    "seconds": 1212242,
-    "charName": "Sara Nefer",
-    "playerName": "darmodej"
-  },
-  {
-    "seconds": 1199265,
-    "charName": "Vykkuk",
-    "playerName": "darmodej"
-  },
-  {
-    "seconds": 1189984,
-    "charName": "Vaeris",
-    "playerName": "tp_master"
-  },
-  {
-    "seconds": 1181192,
+    "seconds": 1230346,
     "charName": "Bledulka ",
     "playerName": "TenKteryVykourilLichaKost"
   },
   {
-    "seconds": 1178688,
+    "seconds": 1212256,
+    "charName": "Sara Nefer",
+    "playerName": "darmodej"
+  },
+  {
+    "seconds": 1209520,
     "charName": "Bjorn Drachenblut",
     "playerName": "Sup__92"
   }

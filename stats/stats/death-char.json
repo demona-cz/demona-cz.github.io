@@ -1,18 +1,23 @@
 [
   {
-    "count": 285,
+    "count": 286,
     "charName": "žoldák",
     "playerName": "pitomec"
   },
   {
-    "count": 53,
+    "count": 54,
     "charName": "Amashiel",
     "playerName": "Amashiel"
   },
   {
-    "count": 51,
+    "count": 52,
     "charName": "Elowen Nightingale",
     "playerName": "Lord Dragoo"
+  },
+  {
+    "count": 50,
+    "charName": "Lady Linsy",
+    "playerName": "Gortek_Gurmmison_JR"
   },
   {
     "count": 49,
@@ -20,19 +25,19 @@
     "playerName": "Lomikar"
   },
   {
-    "count": 49,
-    "charName": "Lady Linsy",
-    "playerName": "Gortek_Gurmmison_JR"
-  },
-  {
     "count": 45,
     "charName": "Yael",
     "playerName": "Stajner2"
   },
   {
-    "count": 43,
+    "count": 44,
     "charName": "Thesmar",
     "playerName": "Tharok"
+  },
+  {
+    "count": 43,
+    "charName": "Lorenc Matlal",
+    "playerName": "matysek06"
   },
   {
     "count": 42,
@@ -40,19 +45,19 @@
     "playerName": "Vomitar"
   },
   {
-    "count": 41,
-    "charName": "Lorenc Matlal",
-    "playerName": "matysek06"
-  },
-  {
     "count": 40,
     "charName": "Morokvíl",
     "playerName": "Brychtezen"
   },
   {
-    "count": 37,
+    "count": 38,
     "charName": "Dupar",
     "playerName": "Tharok"
+  },
+  {
+    "count": 36,
+    "charName": "Kladivbuš Kujperlík",
+    "playerName": "pitomec"
   },
   {
     "count": 36,
@@ -75,7 +80,7 @@
     "playerName": "Welvet"
   },
   {
-    "count": 31,
+    "count": 32,
     "charName": "Velisar",
     "playerName": "Tharok"
   },
@@ -86,17 +91,12 @@
   },
   {
     "count": 31,
-    "charName": "Haggar",
-    "playerName": "wooh"
-  },
-  {
-    "count": 30,
-    "charName": "Sara Nefer",
-    "playerName": "darmodej"
-  },
-  {
-    "count": 30,
     "charName": "Dorin ",
     "playerName": "Seraph_MH"
+  },
+  {
+    "count": 31,
+    "charName": "Haggar",
+    "playerName": "wooh"
   }
 ]

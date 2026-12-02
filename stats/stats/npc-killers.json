@@ -1,66 +1,66 @@
 [
   {
-    "count": 257,
+    "count": 269,
     "name": "Erinye"
   },
   {
-    "count": 228,
+    "count": 246,
     "name": "Obr Šaman"
   },
   {
-    "count": 163,
+    "count": 171,
     "name": "Ohnivý Démon"
   },
   {
-    "count": 157,
+    "count": 162,
     "name": "Kočkodlak z Hluboké jeskyně"
   },
   {
-    "count": 123,
+    "count": 140,
     "name": "Mládě Snovačky"
   },
   {
-    "count": 94,
+    "count": 100,
     "name": "Ettin Válečník"
   },
   {
-    "count": 84,
-    "name": "Rakshasa"
-  },
-  {
-    "count": 80,
+    "count": 93,
     "name": "Démonka strachu"
   },
   {
-    "count": 71,
+    "count": 88,
+    "name": "Rakshasa"
+  },
+  {
+    "count": 72,
     "name": "Toghuk Ghutrum"
   },
   {
-    "count": 63,
+    "count": 66,
     "name": "Rakshasa bojovnice"
   },
   {
-    "count": 63,
+    "count": 66,
     "name": "Prokletý rytíř"
+  },
+  {
+    "count": 56,
+    "name": "Beholder"
+  },
+  {
+    "count": 55,
+    "name": "Dospělá Snovačka z hlubokého lesa"
+  },
+  {
+    "count": 54,
+    "name": "Dorost Snovacky"
   },
   {
     "count": 53,
     "name": "Summoned Vampire"
   },
   {
-    "count": 52,
-    "name": "Dospělá Snovačka z hlubokého lesa"
-  },
-  {
-    "count": 52,
-    "name": "Dorost Snovacky"
-  },
-  {
-    "count": 50,
-    "name": "Beholder"
-  },
-  {
-    "count": 49,
+    "count": 51,
     "name": "Vraždící monstrum, elita"
   },
   {
@@ -72,11 +72,11 @@
     "name": "Skrětvěd, zabijak"
   },
   {
-    "count": 45,
-    "name": "Prízrak vraha"
+    "count": 46,
+    "name": "Praotec Lykanu"
   },
   {
-    "count": 44,
-    "name": "Praotec Lykanu"
+    "count": 45,
+    "name": "Prízrak vraha"
   }
 ]
