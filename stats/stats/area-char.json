@@ -1,21 +1,21 @@
 [
   {
-    "count": 33821,
+    "count": 35127,
     "charName": "Amashiel",
     "playerName": "Amashiel"
   },
   {
-    "count": 33628,
+    "count": 34274,
     "charName": "Lady Linsy",
     "playerName": "Gortek_Gurmmison_JR"
   },
   {
-    "count": 22420,
+    "count": 23056,
     "charName": "Nyrelle",
     "playerName": "tp_master"
   },
   {
-    "count": 21105,
+    "count": 21253,
     "charName": "žoldák",
     "playerName": "pitomec"
   },
@@ -30,32 +30,32 @@
     "playerName": "Allastorr"
   },
   {
-    "count": 13262,
+    "count": 13283,
     "charName": "Donatra de Kordan",
     "playerName": "Lord Dragoo"
   },
   {
-    "count": 12763,
-    "charName": "Darthcecka",
-    "playerName": "Beribet"
-  },
-  {
-    "count": 11921,
+    "count": 13121,
     "charName": "Lorenc Matlal",
     "playerName": "matysek06"
   },
   {
-    "count": 11563,
+    "count": 12764,
+    "charName": "Darthcecka",
+    "playerName": "Beribet"
+  },
+  {
+    "count": 11604,
     "charName": "Elowen Nightingale",
     "playerName": "Lord Dragoo"
   },
   {
-    "count": 10718,
+    "count": 10780,
     "charName": "Velisar",
     "playerName": "Tharok"
   },
   {
-    "count": 10478,
+    "count": 10657,
     "charName": "Vaeris",
     "playerName": "tp_master"
   },
@@ -65,12 +65,17 @@
     "playerName": "Sin"
   },
   {
-    "count": 10001,
+    "count": 10261,
     "charName": "Zlucoblij",
     "playerName": "slencak"
   },
   {
-    "count": 9557,
+    "count": 10050,
+    "charName": "Thesmar",
+    "playerName": "Tharok"
+  },
+  {
+    "count": 9588,
     "charName": "Rehana Rena",
     "playerName": "darmodej"
   },
@@ -80,23 +85,18 @@
     "playerName": "Davis421"
   },
   {
-    "count": 9330,
-    "charName": "Thesmar",
-    "playerName": "Tharok"
-  },
-  {
     "count": 9090,
     "charName": "Calvix",
     "playerName": "Calvix"
   },
   {
-    "count": 8852,
+    "count": 8932,
     "charName": "Furyoso Trapaslikus",
     "playerName": "Beribet"
   },
   {
-    "count": 8538,
-    "charName": "Andrea",
-    "playerName": "Brozijo"
+    "count": 8564,
+    "charName": "Anathema",
+    "playerName": "Vomitar"
   }
 ]
