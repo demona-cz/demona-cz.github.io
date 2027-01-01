@@ -1,11 +1,11 @@
 [
   {
-    "count": 286,
+    "count": 289,
     "charName": "žoldák",
     "playerName": "pitomec"
   },
   {
-    "count": 54,
+    "count": 57,
     "charName": "Amashiel",
     "playerName": "Amashiel"
   },
@@ -25,22 +25,27 @@
     "playerName": "Lomikar"
   },
   {
+    "count": 48,
+    "charName": "Kladivbuš Kujperlík",
+    "playerName": "pitomec"
+  },
+  {
     "count": 45,
     "charName": "Yael",
     "playerName": "Stajner2"
   },
   {
-    "count": 44,
+    "count": 45,
     "charName": "Thesmar",
     "playerName": "Tharok"
   },
   {
-    "count": 43,
+    "count": 44,
     "charName": "Lorenc Matlal",
     "playerName": "matysek06"
   },
   {
-    "count": 42,
+    "count": 43,
     "charName": "Anathema",
     "playerName": "Vomitar"
   },
@@ -55,9 +60,9 @@
     "playerName": "Tharok"
   },
   {
-    "count": 36,
-    "charName": "Kladivbuš Kujperlík",
-    "playerName": "pitomec"
+    "count": 37,
+    "charName": "Tanya de Kordan",
+    "playerName": "arenaq"
   },
   {
     "count": 36,
@@ -93,10 +98,5 @@
     "count": 31,
     "charName": "Dorin ",
     "playerName": "Seraph_MH"
-  },
-  {
-    "count": 31,
-    "charName": "Haggar",
-    "playerName": "wooh"
   }
 ]
